@@ -16,6 +16,9 @@ dist
 .env.development.local
 .env.test.local
 .env.production.local
+*.json        # Ignore all JSON files
+*.lock        # Ignore package-lock.json or yarn.lock if needed
+*.log         # Already covered, but just in case
 
 # Debug
 npm-debug.log*
